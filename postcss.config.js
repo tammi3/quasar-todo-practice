@@ -1,11 +1,13 @@
 // https://github.com/michael-ciniawsky/postcss-load-config
 
+import tailwindcss from '@tailwindcss/postcss'
 import autoprefixer from 'autoprefixer'
 // import rtlcss from 'postcss-rtlcss'
 
 export default {
   plugins: [
     // https://github.com/postcss/autoprefixer
+    tailwindcss(),
     autoprefixer({
       overrideBrowserslist: [
         'last 4 Chrome versions',
